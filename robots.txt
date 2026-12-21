@@ -1,0 +1,26 @@
+# 온희뷰티 마곡 홈페이지 robots.txt — 일반 검색엔진 · AI 검색 크롤러 허용
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://ddalforyou-ctrl.github.io/onhee-beauty/sitemap.xml
