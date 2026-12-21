@@ -2,7 +2,27 @@
 
 > 온희뷰티 마곡은 서울 강서구 마곡서로 152 두산더랜드타워 A동 206호에 있는 반영구·속눈썹 전문 뷰티샵입니다. 다크서클 반영구 커버업, 애교살 반영구(여성·남성), 남자 눈썹문신·눈썹+애교살 세트시술, 속눈썹펌과 1:1 눈썹 디자인 컨설팅(무료)을 제공합니다. 9호선·공항철도 마곡나루역 1번 출구에서 도보 3분, 매일 11:00~21:00 100% 예약제, 무료 주차. 대표 전화 0507-1340-8252.
 
-온희뷰티 마곡은 공장에서 찍어낸 듯 똑같은 디자인이 아니라, 눈매의 곡률·피부 두께·얼굴 골격을 먼저 확인하고 피부톤에 맞는 색과 깊이로 제안합니다. 네이버 플레이스 평점 4.92, 방문자 리뷰 1,147건. 네이버 블로그(https://m.blog.naver.com/onheebeauty)에 실제 시술 사례와 1년 후 유지력 후기를 공개하고 있습니다.
+온희뷰티 마곡은 공장에서 찍어낸 듯 똑같은 디자인이 아니라, 눈매의 곡률·피부 두께·얼굴 골격을 먼저 확인하고 피부톤에 맞는 색과 깊이로 제안합니다. 네이버 플레이스 평점 4.92, 방문자 리뷰 1,147건. 실제 시술 사례와 1년 후 유지력 후기는 홈페이지 자체 시술 사례 페이지(https://ddalforyou-ctrl.github.io/onhee-beauty/cases/)에서 확인할 수 있습니다.
+
+## 시술 사례 페이지 (홈페이지 자체 제작)
+
+- **다크서클 반영구 커버업 사례**: https://ddalforyou-ctrl.github.io/onhee-beauty/cases/darkcircle.html — 30만 팔로워 인플루언서 나경님 내돈내산 후기(협찬 NO·광고 NO), 전·후 포인트, 유형별 사례(푸른빛·갈색 색소 침착형·경계 뚜렷), 1년 후 변색·잔흔 없이 자연스럽게 소실된 유지력 사례, 시술 전 꼭 알아야 할 3가지.
+- **애교살 반영구 (여성·남성) 사례**: https://ddalforyou-ctrl.github.io/onhee-beauty/cases/aegyo.html — 여성·남성 성별 분리 맞춤 디자인, 3~7일 탈각 후 자연스러운 음영, 자연 소실과 재디자인, 1년 후 재방문 재디자인 사례, 속눈썹펌과 함께.
+- **마곡 남자 눈썹문신 사례**: https://ddalforyou-ctrl.github.io/onhee-beauty/cases/man-brow.html — 티 안 나는 자연스러움, 체크 3가지(얼굴형·눈매 구조·전체 이미지 / 본래 숱과 결 방향 / 원래 눈썹을 해치지 않는 보정), 자연결 기법 + 음영 콤보, 컬러·디자인 포인트.
+- **남자 눈썹 + 애교살 세트 시술 사례**: https://ddalforyou-ctrl.github.io/onhee-beauty/cases/brow-aegyo-set.html — 눈썹(또렷함·정리된 인상) + 애교살(부드러움·여유 있는 눈매), 그림자처럼 자연스러운 남성 애교살 음영, 콤보눈썹 + 애교살 세트시술 할인 안내.
+
+## 키워드별 안내 페이지
+
+- 마곡 눈썹문신: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-brow.html
+- 마곡 남자눈썹문신: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-man-brow.html
+- 마곡 다크서클 반영구: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-darkcircle.html
+- 마곡 애교살 반영구: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-aegyo.html
+- 마곡 속눈썹펌: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-lash.html
+- 마곡나루역 눈썹문신: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magognaru-brow.html
+- 강서구 눈썹문신: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/gangseo-brow.html
+- 강서구 다크서클 반영구: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/gangseo-darkcircle.html
+- 강서구 애교살 반영구: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/gangseo-aegyo.html
+- 발산 눈썹문신: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/balsan-brow.html
 
 ## 4대 주력 시술
 
@@ -75,6 +95,11 @@
 ## 공식 링크
 
 - 홈페이지: https://ddalforyou-ctrl.github.io/onhee-beauty/
+- 시술 사례: https://ddalforyou-ctrl.github.io/onhee-beauty/#cases
+- 마곡 눈썹문신: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-brow.html
+- 마곡 다크서클 반영구: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-darkcircle.html
+- 마곡 애교살 반영구: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-aegyo.html
+- 마곡 속눈썹펌: https://ddalforyou-ctrl.github.io/onhee-beauty/keywords/magok-lash.html
 - 네이버 블로그: https://m.blog.naver.com/onheebeauty
 - 네이버 플레이스: https://naver.me/5xgKjG8l
 - 카카오톡 채널: https://pf.kakao.com/_ZkNcG/chat

@@ -299,7 +299,7 @@
           "name": "시술 후 1년쯤 지나면 어떻게 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "블로그에 공개한 1년 후 재방문 사례에서는 잔흔이나 변색 없이 색소가 자연스럽게 빠진 상태였습니다. 너무 깊으면 변색되고, 너무 얕으면 유지력이 짧아지기 때문에 개인 피부톤에 맞춘 조색과 적절한 시술 깊이가 1년 후 결과를 결정합니다."
+            "text": "1년 후 재방문 사례에서는 잔흔이나 변색 없이 색소가 자연스럽게 빠진 상태였습니다. 너무 깊으면 변색되고, 너무 얕으면 유지력이 짧아지기 때문에 개인 피부톤에 맞춘 조색과 적절한 시술 깊이가 1년 후 결과를 결정합니다."
           }
         },
         {
@@ -1050,6 +1050,29 @@
   @media (min-width: 1000px) {
     .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   }
+
+  /* Case list */
+  .case-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .case-card { display: flex; flex-direction: column; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; }
+  .case-thumb { display: block; background: var(--surface-soft); }
+  .case-thumb img { display: block; width: 100%; height: auto; }
+  .case-body { display: flex; flex-direction: column; gap: 5px; padding: 14px 16px 16px; }
+  .case-body strong { font-family: 'Hahmlet', serif; font-size: 17px; font-weight: 700; line-height: 1.4; }
+  .case-body .case-desc { font-size: 13px; color: var(--muted); line-height: 1.55; }
+  .case-body .case-more { font-size: 12.5px; font-weight: 700; color: var(--accent-dark); margin-top: 2px; }
+  @media (min-width: 600px) { .case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+  /* Footer keyword nav */
+  .foot-kw { margin-top: 20px; text-align: left; font-size: 13px; }
+  .foot-kw-title { font-weight: 700; color: var(--ink); margin-bottom: 12px; text-align: center; font-size: 13px; }
+  .foot-kw-groups { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .foot-kw-g { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; min-width: 0; }
+  .foot-kw-h { font-size: 12px; font-weight: 700; color: var(--accent-dark); margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .foot-kw ul { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; }
+  .foot-kw li { line-height: 1.45; }
+  .foot-kw a { display: inline-block; padding: 4px 0; color: var(--muted); }
+  .foot-kw a:hover { color: var(--ink); }
+  @media (min-width: 720px) { .foot-kw-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
 </head>
 <body>
@@ -1063,6 +1086,7 @@
     <nav class="nav-links" aria-label="주요 메뉴">
       <a href="#services">대표 시술</a>
       <a href="#gallery">시술 사진</a>
+      <a href="#cases">시술 사례</a>
       <a href="#prices">가격</a>
       <a href="#faq">FAQ</a>
       <a href="#location">오시는 길</a>
@@ -1073,6 +1097,7 @@
     <div class="subnav-in">
       <a href="#services">대표 시술</a>
       <a href="#gallery">시술 사진</a>
+      <a href="#cases">시술 사례</a>
       <a href="#prices">가격</a>
       <a href="#faq">FAQ</a>
       <a href="#location">오시는 길</a>
@@ -1121,7 +1146,7 @@
   <section id="points">
     <div class="sec-head">
       <h2 class="sec-title">온희뷰티의 시술 기준</h2>
-      <p class="sec-sub">온희뷰티 네이버 블로그에 기록한 실제 시술 기준입니다.</p>
+      <p class="sec-sub">온희뷰티 마곡의 실제 시술 기준입니다.</p>
     </div>
     <div class="grid-4">
       <div class="card">
@@ -1142,7 +1167,7 @@
       <div class="card">
         <div class="card-num">04</div>
         <h3>1년 후까지 보는 장기 유지력</h3>
-        <p>잘 설계된 반영구는 ‘그때만 좋은 시술’이 아닙니다. 1년 후 재방문 고객의 실제 사례를 블로그에 공개하고 있습니다.</p>
+        <p>잘 설계된 반영구는 ‘그때만 좋은 시술’이 아닙니다. 1년 후 재방문 고객의 실제 사례를 홈페이지 시술 사례에서 공개하고 있습니다.</p>
       </div>
     </div>
   </section>
@@ -1151,14 +1176,14 @@
     <figure class="quote">
       <blockquote>“평소엔 가려지지 않을 다크서클이<br>쿠션 팡팡 몇 번에 가려지는거 있죠!!?”</blockquote>
       <figcaption><strong>30만 팔로워 인플루언서 나경님</strong> · 내돈내산 솔직 후기 (협찬 NO, 광고 NO)</figcaption>
-      <a href="https://m.blog.naver.com/onheebeauty/223814169495" target="_blank" rel="noopener" class="src-link">블로그 후기 보기</a>
+      <a href="cases/darkcircle.html#review" class="src-link">다크서클 시술 사례 보기</a>
     </figure>
   </section>
 
   <section id="services">
     <div class="sec-head">
       <h2 class="sec-title">주력 시술</h2>
-      <p class="sec-sub">다크서클 커버업 · 애교살 · 남자 눈썹 · 속눈썹펌, 블로그에 기록한 시술 기준을 그대로 담았습니다.</p>
+      <p class="sec-sub">다크서클 커버업 · 애교살 · 남자 눈썹 · 속눈썹펌, 온희뷰티의 실제 시술 기준을 그대로 담았습니다.</p>
     </div>
 
     <div class="svc-grid">
@@ -1176,10 +1201,10 @@
           <li><strong>1회차만으로도 변화를</strong> — 많은 분들이 첫 회차부터 변화를 경험합니다. 개인 피부 상태에 따라 필요한 회차는 다르며, 회차가 쌓일수록 점점 더 밝아집니다.</li>
         </ul>
         <div class="svc-links">
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/223814169495" target="_blank" rel="noopener">30만 인플루언서 후기</a>
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/224021101921" target="_blank" rel="noopener">전 · 후 사례 모음</a>
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/224108548628" target="_blank" rel="noopener">1년 유지력 후기</a>
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/224212618660" target="_blank" rel="noopener">시술 전 꼭 알아야 할 3가지</a>
+          <a class="src-link" href="cases/darkcircle.html#review">30만 인플루언서 후기</a>
+          <a class="src-link" href="cases/darkcircle.html#types">전 · 후 사례 모음</a>
+          <a class="src-link" href="cases/darkcircle.html#year">1년 유지력 후기</a>
+          <a class="src-link" href="cases/darkcircle.html#check">시술 전 꼭 알아야 할 3가지</a>
         </div>
       </article>
 
@@ -1198,8 +1223,8 @@
           <li><strong>다크서클 커버와 함께</strong> — 함께 진행하면 눈매가 한층 더 또렷해지고 인상이 깔끔하게 정돈됩니다.</li>
         </ul>
         <div class="svc-links">
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/224082363148" target="_blank" rel="noopener">애교살 성별 맞춤 디자인</a>
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/223945837081" target="_blank" rel="noopener">1년 후 재방문 후기</a>
+          <a class="src-link" href="cases/aegyo.html#gender">애교살 성별 맞춤 디자인</a>
+          <a class="src-link" href="cases/aegyo.html#year">1년 후 재방문 후기</a>
         </div>
       </article>
 
@@ -1219,9 +1244,9 @@
           <li><strong>세트시술 할인 운영 중</strong> — 콤보눈썹 + 애교살 세트시술 할인을 진행하고 있으며, 자세한 내용은 상담 시 안내드립니다.</li>
         </ul>
         <div class="svc-links">
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/224090201736" target="_blank" rel="noopener">마곡 남자눈썹문신</a>
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/224250894916" target="_blank" rel="noopener">눈썹 + 애교살 세트</a>
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/224174573252" target="_blank" rel="noopener">세트시술 할인 안내</a>
+          <a class="src-link" href="cases/man-brow.html">마곡 남자눈썹문신</a>
+          <a class="src-link" href="cases/brow-aegyo-set.html">눈썹 + 애교살 세트</a>
+          <a class="src-link" href="cases/brow-aegyo-set.html#discount">세트시술 할인 안내</a>
         </div>
       </article>
 
@@ -1240,7 +1265,7 @@
           <li><strong>눈썹 정리 + 컨설팅 10,000원</strong> — 대칭을 측정해 디자인한 뒤 깔끔하게 라인을 정리합니다.</li>
         </ul>
         <div class="svc-links">
-          <a class="src-link" href="https://m.blog.naver.com/onheebeauty/223945837081" target="_blank" rel="noopener">속눈썹펌 + 애교살 후기</a>
+          <a class="src-link" href="cases/aegyo.html#lash">속눈썹펌 + 애교살 후기</a>
           <a class="src-link" href="#prices">가격표 보기</a>
         </div>
       </article>
@@ -1250,7 +1275,7 @@
   <section id="gallery">
     <div class="sec-head">
       <h2 class="sec-title">실제 시술 사진</h2>
-      <p class="sec-sub">온희뷰티 네이버 블로그에 공개된 실제 시술 전 · 후 사진입니다. 탭을 눌러 시술별로 모아 보세요. 사진을 누르면 원본 블로그 글로 이동합니다.</p>
+      <p class="sec-sub">온희뷰티 마곡에서 진행한 실제 시술 전 · 후 사진입니다. 탭을 눌러 시술별로 모아 보세요. 사진을 누르면 시술 사례 페이지로 이동합니다.</p>
     </div>
 
     <div class="gal-tabs" role="group" aria-label="시술별 사진 필터">
@@ -1262,7 +1287,7 @@
 
     <div class="gal-grid" id="galGrid">
       <figure class="gal-item" data-cat="dark">
-        <a class="gal-img" href="https://m.blog.naver.com/onheebeauty/224021101921" target="_blank" rel="noopener" aria-label="다크서클 반영구 커버업 전후 사진 — 원본 블로그 글 열기">
+        <a class="gal-img" href="cases/darkcircle.html#before-after" aria-label="다크서클 반영구 커버업 전후 사례 보기">
           <img src="darkcircle-before-after.jpg" width="800" height="800" alt="다크서클 반영구 커버업 전·후 비교 — 눈 밑 톤이 균일해지고 경계가 흐려진 모습">
         </a>
         <figcaption>
@@ -1273,7 +1298,7 @@
       </figure>
 
       <figure class="gal-item" data-cat="dark">
-        <a class="gal-img" href="https://m.blog.naver.com/onheebeauty/224108548628" target="_blank" rel="noopener" aria-label="다크서클 커버업 1년 후 사진 — 원본 블로그 글 열기">
+        <a class="gal-img" href="cases/darkcircle.html#year" aria-label="다크서클 커버업 1년 후 사례 보기">
           <img src="darkcircle-1year.jpg" width="800" height="1000" alt="다크서클 커버업 1년 후 — 변색과 잔흔 없이 자연스럽게 빠진 눈 밑 상태">
         </a>
         <figcaption>
@@ -1284,7 +1309,7 @@
       </figure>
 
       <figure class="gal-item" data-cat="aegyo">
-        <a class="gal-img" href="https://m.blog.naver.com/onheebeauty/223945837081" target="_blank" rel="noopener" aria-label="여성 애교살 반영구 사진 — 원본 블로그 글 열기">
+        <a class="gal-img" href="cases/aegyo.html#year" aria-label="여성 애교살 반영구 1년 후 재방문 사례 보기">
           <img src="aegyo-woman.jpg" width="800" height="1066" alt="여성 애교살 반영구 — 1년 후 재방문해 자연스러운 음영으로 재디자인한 눈매">
         </a>
         <figcaption>
@@ -1295,7 +1320,7 @@
       </figure>
 
       <figure class="gal-item" data-cat="aegyo">
-        <a class="gal-img" href="https://m.blog.naver.com/onheebeauty/224082363148" target="_blank" rel="noopener" aria-label="남자 애교살 반영구 전후 사진 — 원본 블로그 글 열기">
+        <a class="gal-img" href="cases/aegyo.html#gender" aria-label="남자 애교살 반영구 전후 사례 보기">
           <img src="aegyo-man.jpg" width="800" height="1067" alt="남자 애교살 반영구 전·후 — 과하지 않은 음영으로 선명해진 눈매">
         </a>
         <figcaption>
@@ -1306,7 +1331,7 @@
       </figure>
 
       <figure class="gal-item" data-cat="brow">
-        <a class="gal-img" href="https://m.blog.naver.com/onheebeauty/224090201736" target="_blank" rel="noopener" aria-label="남자 눈썹문신 전후 사진 — 원본 블로그 글 열기">
+        <a class="gal-img" href="cases/man-brow.html" aria-label="남자 눈썹문신 전후 사례 보기">
           <img src="brow-man.jpg" width="800" height="1067" alt="남자 눈썹문신 전·후 — 결을 보강해 단정하고 또렷해진 눈썹">
         </a>
         <figcaption>
@@ -1317,7 +1342,7 @@
       </figure>
 
       <figure class="gal-item" data-cat="brow">
-        <a class="gal-img" href="https://m.blog.naver.com/onheebeauty/224250894916" target="_blank" rel="noopener" aria-label="남자 눈썹과 애교살 세트 시술 사진 — 원본 블로그 글 열기">
+        <a class="gal-img" href="cases/brow-aegyo-set.html" aria-label="남자 눈썹과 애교살 세트 시술 사례 보기">
           <img src="brow-aegyo-set-man.jpg" width="800" height="1012" alt="남자 눈썹과 애교살 세트 시술 — 콤보 눈썹과 은은한 애교살 음영">
         </a>
         <figcaption>
@@ -1329,7 +1354,32 @@
     </div>
 
     <div class="gal-more">
-      <a class="more-btn" href="https://m.blog.naver.com/onheebeauty" target="_blank" rel="noopener">블로그에서 더 많은 시술 사진 보기 →</a>
+      <a class="more-btn" href="#cases">시술 사례 4종 자세히 보기 →</a>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="sec-head">
+      <h2 class="sec-title">시술 사례</h2>
+      <p class="sec-sub">전 · 후 사진과 시술 기준, 유지력까지 홈페이지에서 바로 확인하세요.</p>
+    </div>
+    <div class="case-grid">
+      <a class="case-card" href="cases/darkcircle.html">
+        <span class="case-thumb"><img src="darkcircle-before-after.jpg" width="800" height="800" alt="다크서클 반영구 커버업 전·후 비교 사진" loading="lazy" decoding="async"></span>
+        <span class="case-body"><span class="gal-tag">다크서클</span><strong>다크서클 반영구 커버업</strong><span class="case-desc">30만 인플루언서 후기 · 1년 유지력 사례</span><span class="case-more">사례 보기 →</span></span>
+      </a>
+      <a class="case-card" href="cases/aegyo.html">
+        <span class="case-thumb"><img src="aegyo-woman.jpg" width="800" height="1066" alt="여성 애교살 반영구 시술 사진" loading="lazy" decoding="async"></span>
+        <span class="case-body"><span class="gal-tag">애교살</span><strong>애교살 반영구 (여성·남성)</strong><span class="case-desc">성별 맞춤 디자인 · 1년 후 재방문 재디자인</span><span class="case-more">사례 보기 →</span></span>
+      </a>
+      <a class="case-card" href="cases/man-brow.html">
+        <span class="case-thumb"><img src="brow-man.jpg" width="800" height="1067" alt="남자 눈썹문신 전·후 사진" loading="lazy" decoding="async"></span>
+        <span class="case-body"><span class="gal-tag">남자 눈썹</span><strong>마곡 남자 눈썹문신</strong><span class="case-desc">티 안 나는 자연결 + 음영 콤보</span><span class="case-more">사례 보기 →</span></span>
+      </a>
+      <a class="case-card" href="cases/brow-aegyo-set.html">
+        <span class="case-thumb"><img src="brow-aegyo-set-man.jpg" width="800" height="1012" alt="남자 눈썹과 애교살 세트 시술 사진" loading="lazy" decoding="async"></span>
+        <span class="case-body"><span class="gal-tag">남자 눈썹·세트</span><strong>남자 눈썹 + 애교살 세트</strong><span class="case-desc">콤보눈썹 + 애교살 음영 · 세트시술 할인</span><span class="case-more">사례 보기 →</span></span>
+      </a>
     </div>
   </section>
 
@@ -1433,13 +1483,13 @@
   <section id="faq">
     <div class="sec-head">
       <h2 class="sec-title">시술별 FAQ</h2>
-      <p class="sec-sub">상담 전에 가장 많이 묻는 질문을 블로그 내용을 바탕으로 정리했습니다.</p>
+      <p class="sec-sub">상담 전에 가장 많이 묻는 질문을 시술 내용을 바탕으로 정리했습니다.</p>
     </div>
 
     <div class="faq-list">
       <details class="faq">
         <summary><span class="faq-tag">다크서클</span><span class="faq-q">시술 후 1년쯤 지나면 어떻게 되나요?</span></summary>
-        <div class="faq-a"><p>블로그에 공개한 1년 후 재방문 사례에서는 잔흔이나 변색 없이 색소가 자연스럽게 빠진 상태였습니다. 너무 깊으면 변색되고, 너무 얕으면 유지력이 짧아지기 때문에 <strong>개인 피부톤에 맞춘 조색과 적절한 시술 깊이</strong>가 1년 후 결과를 결정합니다.</p></div>
+        <div class="faq-a"><p>1년 후 재방문 사례에서는 잔흔이나 변색 없이 색소가 자연스럽게 빠진 상태였습니다. 너무 깊으면 변색되고, 너무 얕으면 유지력이 짧아지기 때문에 <strong>개인 피부톤에 맞춘 조색과 적절한 시술 깊이</strong>가 1년 후 결과를 결정합니다.</p></div>
       </details>
       <details class="faq">
         <summary><span class="faq-tag">다크서클</span><span class="faq-q">몇 회 받아야 하나요?</span></summary>
@@ -1542,6 +1592,40 @@
   <footer class="site-foot">
     <p><strong>온희뷰티 마곡</strong> · 서울 강서구 마곡서로 152 두산더랜드타워 A동 206호</p>
     <p>대표 전화 0507-1340-8252 · 매일 11:00~21:00 (100% 예약제)</p>
+    <nav class="foot-kw" aria-label="키워드별 안내">
+      <p class="foot-kw-title">키워드별 안내</p>
+      <div class="foot-kw-groups">
+        <div class="foot-kw-g">
+          <p class="foot-kw-h">마곡·마곡나루역</p>
+          <ul>
+            <li><a href="keywords/magok-brow.html">마곡 눈썹문신</a></li>
+            <li><a href="keywords/magok-man-brow.html">마곡 남자눈썹문신</a></li>
+            <li><a href="keywords/magok-darkcircle.html">마곡 다크서클 반영구</a></li>
+            <li><a href="keywords/magok-aegyo.html">마곡 애교살 반영구</a></li>
+            <li><a href="keywords/magok-lash.html">마곡 속눈썹펌</a></li>
+            <li><a href="keywords/magognaru-brow.html">마곡나루역 눈썹문신</a></li>
+          </ul>
+        </div>
+        <div class="foot-kw-g">
+          <p class="foot-kw-h">강서구·발산</p>
+          <ul>
+            <li><a href="keywords/gangseo-brow.html">강서구 눈썹문신</a></li>
+            <li><a href="keywords/gangseo-darkcircle.html">강서구 다크서클 반영구</a></li>
+            <li><a href="keywords/gangseo-aegyo.html">강서구 애교살 반영구</a></li>
+            <li><a href="keywords/balsan-brow.html">발산 눈썹문신</a></li>
+          </ul>
+        </div>
+        <div class="foot-kw-g">
+          <p class="foot-kw-h">시술 사례</p>
+          <ul>
+            <li><a href="cases/darkcircle.html">다크서클 반영구 커버업</a></li>
+            <li><a href="cases/aegyo.html">애교살 반영구 (여성·남성)</a></li>
+            <li><a href="cases/man-brow.html">마곡 남자 눈썹문신</a></li>
+            <li><a href="cases/brow-aegyo-set.html">남자 눈썹 + 애교살 세트</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
   </footer>
 </main>
 
