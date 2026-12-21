@@ -28,7 +28,7 @@
 </script>
 <style>
   :root {
-    --bg: #faf7f2; --surface: #ffffff; --surface-soft: #f3ede4; --ink: #241f1c; --muted: #6e645c;
+    --bg: #faf7f2; --surface: #ffffff; --surface-soft: #f3ede4; --ink: #241f1c; --muted: #463c36;
     --line: #e7dfd4; --accent: #a67c52; --accent-dark: #855f3b; --accent-soft: #f5ece1;
     --kakao: #fee500; --kakao-ink: #191919; --naver: #03c75a;
     --header-bg: rgba(250, 247, 242, 0.92); --bar-bg: rgba(255, 255, 255, 0.96);
@@ -36,7 +36,7 @@
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #15120f; --surface: #1f1a16; --surface-soft: #2a231d; --ink: #f4ede4; --muted: #b9ac9e;
+      --bg: #15120f; --surface: #1f1a16; --surface-soft: #2a231d; --ink: #f4ede4; --muted: #d9cdc1;
       --line: #332a23; --accent: #c79c6e; --accent-dark: #e3bd90; --accent-soft: #2d231a;
       --header-bg: rgba(21, 18, 15, 0.92); --bar-bg: rgba(31, 26, 22, 0.96);
       --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
@@ -46,7 +46,7 @@
   html { scroll-behavior: smooth; }
   body {
     font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-    background: var(--bg); color: var(--ink); line-height: 1.65;
+    background: var(--bg); color: var(--ink); line-height: 1.78;
     -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word;
     -webkit-tap-highlight-color: transparent; padding-bottom: calc(92px + env(safe-area-inset-bottom));
   }
@@ -63,26 +63,26 @@
   .brand { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
   .brand-en { font-family: 'Bodoni Moda', 'Hahmlet', serif; font-size: 13px; letter-spacing: 0.14em; color: var(--accent-dark); font-weight: 600; }
   .brand-ko { font-family: 'Hahmlet', serif; font-size: 16px; font-weight: 700; color: var(--ink); }
-  .nav-links { display: none; gap: 16px; font-size: 14px; color: var(--muted); font-weight: 500; white-space: nowrap; }
+  .nav-links { display: none; gap: 16px; font-size: 15px; color: var(--muted); font-weight: 500; white-space: nowrap; }
   .nav-links a { padding: 8px 0; }
   .nav-links a:hover { color: var(--ink); }
-  .top-call { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .top-call { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 14px; font-weight: 600; white-space: nowrap; }
   .top-call:active { transform: scale(0.97); }
   .subnav { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; border-top: 1px solid var(--line); }
   .subnav::-webkit-scrollbar { display: none; }
   .subnav-in { display: flex; gap: 8px; width: max-content; min-width: 100%; padding: 8px 16px; }
-  .subnav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--surface-soft); color: var(--ink); font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .subnav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--surface-soft); color: var(--ink); font-size: 14.5px; font-weight: 600; white-space: nowrap; }
 
-  .crumb { padding: 14px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  .crumb { padding: 14px 0 0; font-size: 14px; color: var(--muted); line-height: 1.65; }
   .crumb a { color: var(--accent-dark); font-weight: 600; }
   .crumb .sep { margin: 0 6px; opacity: 0.6; }
 
   .page-hero { padding: 14px 0 4px; }
-  .kicker { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark); font-size: 12px; font-weight: 700; margin-bottom: 12px; }
+  .kicker { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark); font-size: 13px; font-weight: 700; margin-bottom: 12px; }
   .page-hero h1 { font-family: 'Hahmlet', serif; font-size: clamp(24px, 4.8vw, 36px); line-height: 1.32; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; margin-bottom: 10px; }
-  .page-hero .lead { font-size: 15px; color: var(--muted); max-width: 740px; }
+  .page-hero .lead { font-size: 16.5px; color: var(--muted); max-width: 740px; line-height: 1.72; }
   .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px; border-radius: 12px; font-size: 14.5px; font-weight: 700; transition: transform 0.12s ease; text-align: center; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px; border-radius: 12px; font-size: 16px; font-weight: 700; transition: transform 0.12s ease; text-align: center; }
   .btn:active { transform: scale(0.97); }
   .btn-kakao { background: var(--kakao); color: var(--kakao-ink); }
   .btn-naver { background: var(--naver); color: #fff; }
@@ -95,103 +95,103 @@
   .media-grid.two figure { display: flex; flex-direction: column; }
   .media-grid.two figcaption { margin-top: auto; }
   .media-grid img { display: block; width: 100%; height: auto; }
-  .media-grid figcaption { padding: 10px 14px 12px; font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+  .media-grid figcaption { padding: 10px 14px 12px; font-size: 14.5px; color: var(--muted); line-height: 1.6; }
 
   .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
   .stat-box { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 8px; text-align: center; min-width: 0; }
-  .stat-box strong { display: block; font-size: 16px; color: var(--accent-dark); font-weight: 700; line-height: 1.3; }
-  .stat-box span { font-size: 11.5px; color: var(--muted); }
+  .stat-box strong { display: block; font-size: 18px; color: var(--accent-dark); font-weight: 700; line-height: 1.3; }
+  .stat-box span { font-size: 13.5px; color: var(--muted); }
 
   section.block { padding: 26px 0 0; }
   .sec-head { margin-bottom: 14px; }
-  .sec-title { font-family: 'Hahmlet', serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 4px; text-wrap: balance; }
-  .sec-sub { font-size: 13.5px; color: var(--muted); }
+  .sec-title { font-family: 'Hahmlet', serif; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 4px; text-wrap: balance; }
+  .sec-sub { font-size: 15.5px; color: var(--muted); line-height: 1.65; }
 
   .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 20px 18px; }
   .panel + .panel { margin-top: 10px; }
-  .panel h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 8px; line-height: 1.45; }
-  .panel p { font-size: 14px; color: var(--ink); line-height: 1.78; }
+  .panel h3 { font-size: 17.5px; font-weight: 700; margin-bottom: 8px; line-height: 1.5; }
+  .panel p { font-size: 16px; color: var(--ink); line-height: 1.85; }
   .panel p + p { margin-top: 9px; }
-  .panel p.small { font-size: 13px; color: var(--muted); }
+  .panel p.small { font-size: 14.5px; color: var(--muted); }
   .panel ul.plain { list-style: none; display: flex; flex-direction: column; gap: 7px; }
-  .panel ul.plain li { position: relative; padding-left: 14px; font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+  .panel ul.plain li { position: relative; padding-left: 15px; font-size: 15.5px; color: var(--muted); line-height: 1.75; }
   .panel ul.plain li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
   .panel ul.plain li strong { color: var(--ink); font-weight: 700; }
   .panel.tint { background: var(--accent-soft); border-color: var(--line); }
-  .note { font-size: 12.5px; color: var(--muted); margin-top: 10px; line-height: 1.6; }
+  .note { font-size: 14px; color: var(--muted); margin-top: 10px; line-height: 1.65; }
 
   .two-col { display: grid; grid-template-columns: 1fr; gap: 10px; }
   .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
-  .tag { display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-dark); font-size: 11px; font-weight: 700; line-height: 1.6; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-dark); font-size: 12.5px; font-weight: 700; line-height: 1.6; }
 
   .tick-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
   .tick-list li { display: flex; gap: 10px; align-items: flex-start; }
-  .tick-list .tick { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-dark); font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
-  .tick-list b { display: block; font-size: 14.5px; line-height: 1.5; }
-  .tick-list span.txt { font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+  .tick-list .tick { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-dark); font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+  .tick-list b { display: block; font-size: 16px; line-height: 1.55; }
+  .tick-list span.txt { font-size: 15.5px; color: var(--muted); line-height: 1.75; }
 
   .num-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
   .num-list li { display: flex; gap: 12px; align-items: flex-start; }
-  .num-list .num { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--bg); font-weight: 700; font-size: 12.5px; display: flex; align-items: center; justify-content: center; margin-top: 2px; font-family: 'Bodoni Moda', serif; }
-  .num-list b { display: block; font-size: 14.5px; line-height: 1.5; }
-  .num-list span.txt { font-size: 13.5px; color: var(--muted); line-height: 1.68; }
+  .num-list .num { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: var(--bg); font-weight: 700; font-size: 13.5px; display: flex; align-items: center; justify-content: center; margin-top: 2px; font-family: 'Bodoni Moda', serif; }
+  .num-list b { display: block; font-size: 16px; line-height: 1.55; }
+  .num-list span.txt { font-size: 15.5px; color: var(--muted); line-height: 1.78; }
 
   .quote { background: linear-gradient(140deg, #352c26 0%, #4b3c32 100%); color: #fff; border-radius: 22px; padding: 24px 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
   .quote blockquote { font-family: 'Hahmlet', serif; font-size: clamp(18px, 2.6vw, 22px); line-height: 1.5; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
-  .quote figcaption { font-size: 12.5px; color: rgba(255, 255, 255, 0.8); line-height: 1.6; }
+  .quote figcaption { font-size: 14.5px; color: rgba(255, 255, 255, 0.92); line-height: 1.65; }
   .quote figcaption strong { color: #f6dfc4; font-weight: 700; }
 
   .gal-grid2 { columns: 2; column-gap: 10px; }
   .gal-grid2 figure { break-inside: avoid; -webkit-column-break-inside: avoid; margin: 0 0 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
   .gal-grid2 img { display: block; width: 100%; height: auto; }
-  .gal-grid2 figcaption { padding: 9px 11px 11px; font-size: 12px; color: var(--muted); line-height: 1.5; }
+  .gal-grid2 figcaption { padding: 10px 12px 12px; font-size: 14px; color: var(--muted); line-height: 1.55; }
 
-  .price-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .price-table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
   .price-table th, .price-table td { padding: 11px 4px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-  .price-table th { font-size: 12px; color: var(--muted); font-weight: 700; }
+  .price-table th { font-size: 13.5px; color: var(--muted); font-weight: 700; }
   .price-table td:last-child { text-align: right; font-weight: 700; color: var(--accent-dark); white-space: nowrap; }
   .price-table tr:last-child td { border-bottom: 0; }
-  .price-table .sub { display: block; font-size: 12px; color: var(--muted); font-weight: 400; margin-top: 2px; }
+  .price-table .sub { display: block; font-size: 13.5px; color: var(--muted); font-weight: 400; margin-top: 2px; }
 
   .link-cards { display: grid; grid-template-columns: 1fr; gap: 10px; }
   .link-card { display: flex; flex-direction: column; gap: 3px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
-  .link-card strong { font-size: 14.5px; line-height: 1.45; }
-  .link-card span { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
-  .link-card .more { color: var(--accent-dark); font-weight: 700; font-size: 12.5px; margin-top: 4px; }
+  .link-card strong { font-size: 16.5px; line-height: 1.5; }
+  .link-card span { font-size: 14.5px; color: var(--muted); line-height: 1.6; }
+  .link-card .more { color: var(--accent-dark); font-weight: 700; font-size: 14px; margin-top: 4px; }
 
   .kw-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .kw-chips a { display: inline-flex; align-items: center; min-height: 42px; padding: 0 13px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 13px; font-weight: 600; }
+  .kw-chips a { display: inline-flex; align-items: center; min-height: 42px; padding: 0 13px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 14.5px; font-weight: 600; }
   .kw-chips a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 
   .faq-list { display: flex; flex-direction: column; gap: 10px; }
   .faq { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
   .faq summary { display: flex; align-items: center; gap: 8px; min-height: 54px; padding: 13px 16px; cursor: pointer; list-style: none; }
   .faq summary::-webkit-details-marker { display: none; }
-  .faq-q { flex: 1; min-width: 0; font-size: 14.5px; font-weight: 600; line-height: 1.45; }
+  .faq-q { flex: 1; min-width: 0; font-size: 16.5px; font-weight: 600; line-height: 1.5; }
   .faq summary::after { content: "+"; flex: none; font-size: 20px; font-weight: 400; line-height: 1; color: var(--accent-dark); transition: transform 0.15s ease; }
   .faq[open] summary::after { transform: rotate(45deg); }
-  .faq-a { padding: 0 16px 16px; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+  .faq-a { padding: 0 16px 16px; font-size: 15.5px; color: var(--muted); line-height: 1.8; }
   .faq-a strong { color: var(--ink); font-weight: 600; }
 
   .info-row { display: flex; flex-direction: column; gap: 3px; padding: 11px 0; border-bottom: 1px solid var(--line); }
   .info-row:last-child { border-bottom: none; }
   .info-row:first-child { padding-top: 0; }
-  .info-label { font-size: 12px; font-weight: 700; color: var(--accent-dark); }
-  .info-val { font-size: 14px; color: var(--ink); line-height: 1.65; }
+  .info-label { font-size: 14px; font-weight: 700; color: var(--accent-dark); }
+  .info-val { font-size: 16px; color: var(--ink); line-height: 1.7; }
 
   .cta-panel { background: linear-gradient(145deg, #2d2622 0%, #443831 100%); color: #fff; border-radius: 24px; padding: 26px 22px; box-shadow: var(--shadow); }
   .cta-panel h2 { font-family: 'Hahmlet', serif; font-size: clamp(19px, 3.4vw, 25px); line-height: 1.4; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; margin-bottom: 8px; }
-  .cta-panel p { font-size: 13.5px; color: rgba(255, 255, 255, 0.82); line-height: 1.7; }
+  .cta-panel p { font-size: 15.5px; color: rgba(255, 255, 255, 0.94); line-height: 1.75; }
 
-  .site-foot { padding: 22px 0 10px; border-top: 1px solid var(--line); margin-top: 26px; font-size: 12px; color: var(--muted); line-height: 1.7; text-align: center; }
+  .site-foot { padding: 22px 0 10px; border-top: 1px solid var(--line); margin-top: 26px; font-size: 13.5px; color: var(--muted); line-height: 1.7; text-align: center; }
   .site-foot strong { color: var(--ink); font-weight: 700; }
-  .foot-kw { margin-top: 20px; text-align: left; font-size: 13px; }
-  .foot-kw-title { font-weight: 700; color: var(--ink); margin-bottom: 12px; text-align: center; font-size: 13px; }
+  .foot-kw { margin-top: 20px; text-align: left; font-size: 14.5px; }
+  .foot-kw-title { font-weight: 700; color: var(--ink); margin-bottom: 12px; text-align: center; font-size: 15px; }
   .foot-kw-groups { display: grid; grid-template-columns: 1fr; gap: 14px; }
   .foot-kw-g { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; min-width: 0; }
-  .foot-kw-h { font-size: 12px; font-weight: 700; color: var(--accent-dark); margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .foot-kw-h { font-size: 14px; font-weight: 700; color: var(--accent-dark); margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
   .foot-kw ul { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; }
-  .foot-kw li { line-height: 1.45; }
+  .foot-kw li { line-height: 1.55; }
   .foot-kw a { display: inline-block; padding: 4px 0; color: var(--muted); }
   .foot-kw a:hover { color: var(--ink); }
 
@@ -272,7 +272,7 @@
 <li><span class="tick">✓</span><div><b>또렷해진 눈매 · 선하고 믿음직한 인상 · 깔끔하게 정돈된 얼굴 비율</b></div></li>
 </ul></div></section>
 <section class="block" id="faq"><div class="sec-head"><h2 class="sec-title">자주 묻는 질문</h2><p class="sec-sub">상담 전에 가장 많이 묻는 질문을 정리했습니다.</p></div><div class="faq-list"><details class="faq" open><summary><span class="faq-q">티 안 나게 자연스럽게 할 수 있나요?</span></summary><div class="faq-a"><p>남성 눈썹 디자인의 핵심은 티 안 나는 자연스러움입니다. 얼굴형·눈매 구조·전체 이미지, 본래 숱의 양과 결 방향, 원래 눈썹을 해치지 않는 보정을 먼저 확인하고, 기존 눈썹 위에 결을 추가해 부족한 부분만 최소한으로 채웁니다.</p></div></details><details class="faq"><summary><span class="faq-q">눈썹 숱이 많은데도 받아야 하나요?</span></summary><div class="faq-a"><p>숱은 있지만 모양이 흐릿하거나 눈썹 길이가 짧아 약해 보이는 경우가 많습니다. 이런 경우 정확한 쉐입을 잡고 결을 보강하거나, 길이를 자연스럽게 연장해 선하고 또렷한 인상으로 정돈합니다.</p></div></details><details class="faq"><summary><span class="faq-q">어떤 색으로 하나요?</span></summary><div class="faq-a"><p>너무 진하면 날카로워 보이고 너무 연하면 흐려 보이기 때문에, 얼굴형과 눈매에 어울리는 중간 톤의 내추럴 컬러로 안정감을 줍니다. 눈썹 앞머리는 부드럽게, 중간부터 끝은 정돈된 라인으로 마무리합니다.</p></div></details><details class="faq"><summary><span class="faq-q">가격은 얼마인가요?</span></summary><div class="faq-a"><p>자연눈썹·남자눈썹 반영구는 피부톤·모량 맞춤 1:1 상담 후 진행합니다. 1:1 눈썹 디자인 컨설팅은 무료이고, 눈썹 정리 + 컨설팅은 10,000원입니다.</p></div></details><details class="faq"><summary><span class="faq-q">애교살 세트로도 받을 수 있나요?</span></summary><div class="faq-a"><p>네. 콤보눈썹 + 애교살 세트시술 할인을 운영 중입니다. 자세한 내용은 상담 시 안내드립니다.</p></div></details></div></section>
-<section class="block" id="related"><div class="sec-head"><h2 class="sec-title">함께 보면 좋은 페이지</h2></div><div class="link-cards two"><a class="link-card" href="brow-aegyo-set.html"><strong>남자 눈썹 + 애교살 세트 시술 사례</strong><span>콤보 눈썹 + 애교살 음영으로 호감형 인상 완성</span><span class="more">자세히 보기 →</span></a><a class="link-card" href="../keywords/magok-brow.html"><strong>마곡 눈썹문신</strong><span>마곡·마곡나루역 눈썹문신 안내와 가격</span><span class="more">자세히 보기 →</span></a><a class="link-card" href="../keywords/magok-man-brow.html"><strong>마곡 남자눈썹문신</strong><span>마곡에서 받는 남자 눈썹문신 안내</span><span class="more">자세히 보기 →</span></a><a class="link-card" href="../keywords/gangseo-brow.html"><strong>강서구 눈썹문신</strong><span>강서구에서 방문하는 눈썹문신 안내</span><span class="more">자세히 보기 →</span></a></div></section>
+<section class="block" id="related"><div class="sec-head"><h2 class="sec-title">함께 보면 좋은 페이지</h2></div><div class="link-cards two"><a class="link-card" href="brow-scar.html"><strong>눈썹문신 잔흔커버·리디자인 사례</strong><span>잔흔·번짐·비대칭 라인을 새 디자인으로 커버</span><span class="more">자세히 보기 →</span></a><a class="link-card" href="brow-aegyo-set.html"><strong>남자 눈썹 + 애교살 세트 시술 사례</strong><span>콤보 눈썹 + 애교살 음영으로 호감형 인상 완성</span><span class="more">자세히 보기 →</span></a><a class="link-card" href="../keywords/magok-brow.html"><strong>마곡 눈썹문신</strong><span>마곡·마곡나루역 눈썹문신 안내와 가격</span><span class="more">자세히 보기 →</span></a><a class="link-card" href="../keywords/magok-man-brow.html"><strong>마곡 남자눈썹문신</strong><span>마곡에서 받는 남자 눈썹문신 안내</span><span class="more">자세히 보기 →</span></a><a class="link-card" href="../keywords/gangseo-brow.html"><strong>강서구 눈썹문신</strong><span>강서구에서 방문하는 눈썹문신 안내</span><span class="more">자세히 보기 →</span></a></div></section>
 <section class="block" id="reserve">
   <div class="cta-panel">
     <h2>남자 눈썹, 내 얼굴형에 맞는 디자인부터</h2>
@@ -292,7 +292,7 @@
   <p>대표 전화 0507-1340-8252 · 매일 11:00~21:00 (100% 예약제)</p>
   <nav class="foot-kw" aria-label="키워드별 안내">
     <p class="foot-kw-title">키워드별 안내</p>
-    <div class="foot-kw-groups"><div class="foot-kw-g"><p class="foot-kw-h">마곡·마곡나루역</p><ul><li><a href="../keywords/magok-brow.html">마곡 눈썹문신</a></li><li><a href="../keywords/magok-man-brow.html">마곡 남자눈썹문신</a></li><li><a href="../keywords/magok-darkcircle.html">마곡 다크서클 반영구</a></li><li><a href="../keywords/magok-aegyo.html">마곡 애교살 반영구</a></li><li><a href="../keywords/magok-lash.html">마곡 속눈썹펌</a></li><li><a href="../keywords/magognaru-brow.html">마곡나루역 눈썹문신</a></li></ul></div><div class="foot-kw-g"><p class="foot-kw-h">강서구·발산</p><ul><li><a href="../keywords/gangseo-brow.html">강서구 눈썹문신</a></li><li><a href="../keywords/gangseo-darkcircle.html">강서구 다크서클 반영구</a></li><li><a href="../keywords/gangseo-aegyo.html">강서구 애교살 반영구</a></li><li><a href="../keywords/balsan-brow.html">발산 눈썹문신</a></li></ul></div><div class="foot-kw-g"><p class="foot-kw-h">시술 사례</p><ul><li><a href="darkcircle.html">다크서클 반영구 커버업</a></li><li><a href="aegyo.html">애교살 반영구 (여성·남성)</a></li><li><a href="man-brow.html" aria-current="page">마곡 남자 눈썹문신</a></li><li><a href="brow-aegyo-set.html">남자 눈썹 + 애교살 세트</a></li></ul></div></div>
+    <div class="foot-kw-groups"><div class="foot-kw-g"><p class="foot-kw-h">마곡·마곡나루역</p><ul><li><a href="../keywords/magok-brow.html">마곡 눈썹문신</a></li><li><a href="../keywords/magok-man-brow.html">마곡 남자눈썹문신</a></li><li><a href="../keywords/magok-darkcircle.html">마곡 다크서클 반영구</a></li><li><a href="../keywords/magok-aegyo.html">마곡 애교살 반영구</a></li><li><a href="../keywords/magok-lash.html">마곡 속눈썹펌</a></li><li><a href="../keywords/magognaru-brow.html">마곡나루역 눈썹문신</a></li></ul></div><div class="foot-kw-g"><p class="foot-kw-h">강서구·발산</p><ul><li><a href="../keywords/gangseo-brow.html">강서구 눈썹문신</a></li><li><a href="../keywords/gangseo-darkcircle.html">강서구 다크서클 반영구</a></li><li><a href="../keywords/gangseo-aegyo.html">강서구 애교살 반영구</a></li><li><a href="../keywords/balsan-brow.html">발산 눈썹문신</a></li></ul></div><div class="foot-kw-g"><p class="foot-kw-h">시술 사례</p><ul><li><a href="darkcircle.html">다크서클 반영구 커버업</a></li><li><a href="aegyo.html">애교살 반영구 (여성·남성)</a></li><li><a href="man-brow.html" aria-current="page">마곡 남자 눈썹문신</a></li><li><a href="brow-aegyo-set.html">남자 눈썹 + 애교살 세트</a></li><li><a href="brow-scar.html">눈썹문신 잔흔커버·리디자인</a></li><li><a href="man-aegyo.html">남자 애교살 반영구</a></li></ul></div></div>
   </nav>
 </footer>
 
