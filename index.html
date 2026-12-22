@@ -1208,6 +1208,32 @@
       .brand-en, .brand-ko { animation: none !important; background-position: 130% 50%, 130% 50%, 0 0; }
     }
   }
+
+  /* 매장 공간 */
+  .space-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .space-card { margin: 0; display: flex; flex-direction: column; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 12px 26px rgba(133, 95, 59, 0.10); }
+  .space-card--lead, .space-card--wide { grid-column: 1 / -1; }
+  .space-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface-soft); }
+  .space-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .space-card--powder .space-img img { object-position: 50% 30%; }
+  .space-card figcaption { display: flex; flex-direction: column; gap: 4px; padding: 13px 15px 15px; }
+  .space-tag { align-self: flex-start; padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark); font-size: 12px; font-weight: 700; line-height: 1.45; letter-spacing: 0.02em; }
+  .space-card strong { font-family: 'Hahmlet', serif; font-size: 17.5px; font-weight: 700; line-height: 1.42; letter-spacing: -0.01em; }
+  .space-card--lead strong, .space-card--wide strong { font-size: 19px; }
+  .space-card p { font-size: 14.5px; color: var(--muted); line-height: 1.6; }
+  @media (max-width: 599px) {
+    .space-card:not(.space-card--lead):not(.space-card--wide) figcaption { padding: 10px 11px 12px; gap: 3px; }
+    .space-card:not(.space-card--lead):not(.space-card--wide) .space-tag { padding: 2px 7px; font-size: 11px; }
+    .space-card:not(.space-card--lead):not(.space-card--wide) strong { font-size: 14.5px; line-height: 1.4; }
+    .space-card:not(.space-card--lead):not(.space-card--wide) p { font-size: 12.5px; line-height: 1.5; }
+  }
+  @media (min-width: 600px) {
+    .space-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .space-card--lead { grid-column: 1 / -1; }
+    .space-card--wide { grid-column: auto; }
+    .space-card--lead .space-img { aspect-ratio: 2 / 1; }
+    .space-card--lead .space-img img { object-position: 50% 58%; }
+  }
 </style>
 </head>
 <body>
@@ -1239,6 +1265,7 @@
       <a href="#prices">가격</a>
       <a href="#care">관리 팁</a>
       <a href="#faq">FAQ</a>
+      <a href="#space">매장 공간</a>
       <a href="#location">오시는 길</a>
     </div>
   </nav>
@@ -1983,6 +2010,51 @@
         <summary><span class="faq-tag">남자 눈썹</span><span class="faq-q">눈썹문신 잔흔도 커버할 수 있나요?</span></summary>
         <div class="faq-a"><p>네. 오래된 반영구 눈썹의 잔흔·번짐·비대칭 라인은 얼굴형과 눈매에 맞는 새 디자인을 먼저 잡고, 피부 톤에 맞는 색소와 농도 조절·미세 음영으로 커버합니다. 2년 전 반영구 눈썹 잔흔을 세미아치 디자인으로 커버업한 사례를 <a href="cases/brow-scar.html" style="text-decoration:underline;text-underline-offset:3px">시술 사례</a>에서 확인하실 수 있습니다.</p></div>
       </details>
+    </div>
+  </section>
+
+  <section id="space">
+    <div class="sec-head">
+      <h2 class="sec-title">매장 공간</h2>
+      <p class="sec-sub">마곡나루역 1번 출구 도보 3분, 온희뷰티 마곡의 실제 매장 공간입니다. 리셉션·프라이빗 시술실·파우더룸·1:1 상담 공간을 100% 예약제로 단정하게 이용하실 수 있습니다.</p>
+    </div>
+
+    <div class="space-grid">
+      <figure class="space-card space-card--lead">
+        <span class="space-img"><img src="images/space/01-reception.jpg" width="1200" height="900" alt="온희뷰티 마곡 리셉션·대기 공간 — 아치형 입구와 커브 소파, 카운터 옆 자격증 액자가 보이는 매장 전경" loading="lazy" decoding="async"></span>
+        <figcaption>
+          <span class="space-tag">리셉션 · 대기</span>
+          <strong>아치형 입구가 있는 리셉션 · 대기 공간</strong>
+          <p>카운터 옆 커브 소파에서 잠시 쉬며 상담을 기다리는 공간입니다.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="space-card space-card--room">
+        <span class="space-img"><img src="images/space/02-room.jpg" width="1200" height="900" alt="온희뷰티 마곡 프라이빗 시술실 — 커튼으로 나뉜 2개의 베드와 위생 소독기" loading="lazy" decoding="async"></span>
+        <figcaption>
+          <span class="space-tag">프라이빗 시술실</span>
+          <strong>커튼으로 나뉜 2베드 시술실</strong>
+          <p>위생 소독기를 갖춘 청결한 공간입니다.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="space-card space-card--powder">
+        <span class="space-img"><img src="images/space/03-powder.jpg" width="1200" height="1600" alt="온희뷰티 마곡 파우더룸 — 팔각 골드 거울과 화이트 화장대, 골드 스툴" loading="lazy" decoding="async"></span>
+        <figcaption>
+          <span class="space-tag">파우더룸</span>
+          <strong>팔각 골드 거울 파우더룸</strong>
+          <p>시술 전후 메이크업을 정돈하는 공간입니다.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="space-card space-card--wide space-card--consult">
+        <span class="space-img"><img src="images/space/04-consult.jpg" width="1200" height="900" alt="온희뷰티 마곡 1:1 상담 공간 — 대리석 상담 테이블과 자연광 커튼, 세면대" loading="lazy" decoding="async"></span>
+        <figcaption>
+          <span class="space-tag">1:1 상담</span>
+          <strong>자연광 커튼과 세면대가 있는 1:1 상담 공간</strong>
+          <p>대리석 테이블에서 눈썹 디자인과 시술 계획을 함께 상의합니다.</p>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
