@@ -61,8 +61,6 @@
   }
   .header-in { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
   .brand { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-  .brand-en { font-family: 'Bodoni Moda', 'Hahmlet', serif; font-size: 13px; letter-spacing: 0.14em; color: var(--accent-dark); font-weight: 600; }
-  .brand-ko { font-family: 'Hahmlet', serif; font-size: 16px; font-weight: 700; color: var(--ink); }
   .nav-links { display: none; gap: 16px; font-size: 15px; color: var(--muted); font-weight: 500; white-space: nowrap; }
   .nav-links a { padding: 8px 0; }
   .nav-links a:hover { color: var(--ink); }
@@ -207,6 +205,68 @@
     .link-cards.two { grid-template-columns: 1fr 1fr; }
     .gal-grid2 { columns: 3; column-gap: 12px; }
     .foot-kw-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+
+  /* v1 — 헤더 로고: 로즈골드·샴페인골드 그라디언트 + 흐르는 샴페인 빛
+     ONHEE Logo EN: Playfair Display © 2017 The Playfair Display Project Authors / SIL OFL 1.1 (글자 서브셋)
+     ONHEE Logo KR: Hahmlet © 2020 The Hahmlet Project Authors / SIL OFL 1.1 (글자 서브셋) */
+  @font-face { font-family: "ONHEE Logo EN"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/logo-en-playfair.woff2") format("woff2"); }
+  @font-face { font-family: "ONHEE Logo KR"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/logo-ko-hahmlet.woff2") format("woff2"); }
+  :root {
+    --logo-en-ink: #8a3d42;
+    --logo-ko-ink: #7c363c;
+    --logo-en-grad: linear-gradient(100deg, #8a3d42 0%, #9c4c50 20%, #a25c55 40%, #9b5a45 58%, #95582f 78%, #6a412b 100%);
+    --logo-ko-grad: linear-gradient(100deg, #7c363c 0%, #8f4448 20%, #98504b 40%, #824b2b 66%, #5b3723 88%, #7c363c 100%);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --logo-en-ink: #ecc0a6;
+      --logo-ko-ink: #f0c8a8;
+      --logo-en-grad: linear-gradient(100deg, #e0a591 0%, #efc29f 24%, #f5d6a2 46%, #d6a273 70%, #bf8a5d 88%, #e0a591 100%);
+      --logo-ko-grad: linear-gradient(100deg, #e6b09b 0%, #f2c9a4 24%, #f8dba9 46%, #dcaa7b 70%, #c89468 88%, #e6b09b 100%);
+    }
+  }
+  .brand { gap: 2px; }
+  .brand-en {
+    font-family: "ONHEE Logo EN", 'Playfair Display', 'Bodoni Moda', serif;
+    font-weight: 600;
+    font-size: 12.5px;
+    letter-spacing: 0.22em;
+    line-height: 1.2;
+    color: var(--logo-en-ink);
+  }
+  .brand-ko {
+    font-family: "ONHEE Logo KR", 'Hahmlet', 'Noto Serif KR', serif;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 0.015em;
+    line-height: 1.25;
+    color: var(--logo-ko-ink);
+  }
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .brand-en, .brand-ko {
+      background-image:
+        linear-gradient(112deg, rgba(255,255,255,0) 44%, rgba(255,247,220,.5) 48%, rgba(255,253,242,.95) 50%, rgba(255,247,220,.5) 52%, rgba(255,255,255,0) 56%),
+        linear-gradient(112deg, rgba(255,236,190,0) 28%, rgba(255,236,190,.22) 50%, rgba(255,236,190,0) 72%),
+        var(--logo-grad);
+      background-size: 200% 100%, 200% 100%, 100% 100%;
+      background-repeat: repeat, repeat, no-repeat;
+      background-position: 130% 50%, 130% 50%, 0 0;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+      animation: onheeLogoShimmer 4.8s linear infinite;
+    }
+    .brand-en { --logo-grad: var(--logo-en-grad); }
+    .brand-ko { --logo-grad: var(--logo-ko-grad); animation-delay: .24s; }
+    @keyframes onheeLogoShimmer {
+      0%, 8% { background-position: 130% 50%, 130% 50%, 0 0; }
+      62%, 100% { background-position: -130% 50%, -130% 50%, 0 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .brand-en, .brand-ko { animation: none !important; background-position: 130% 50%, 130% 50%, 0 0; }
+    }
   }
 </style>
 </head>
